@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>트리거 포인트 마스터</title>
+  </head>
+  <body>
+    <div id="root">
+      <p
+        style="
+          padding: 2rem;
+          text-align: center;
+          color: #64748b;
+          font-family: system-ui, sans-serif;
+          font-size: 15px;
+        "
+      >
+        불러오는 중…
+      </p>
+    </div>
+    <script>
+      (function () {
+        function showHelp() {
+          var el = document.getElementById('root');
+          if (!el || el.getAttribute('data-react-mounted') === 'true') return;
+          el.innerHTML =
+            '<div style="padding:2rem;max-width:28rem;margin:2rem auto;font-family:system-ui,sans-serif;line-height:1.6;color:#334155">' +
+            '<h1 style="font-size:1.25rem;margin-bottom:1rem">앱이 보이지 않나요?</h1>' +
+            '<p style="margin-bottom:1rem">이 프로젝트는 <strong>Vite 개발 서버</strong>로 실행해야 합니다. 탐색기에서 <code>index.html</code>만 더블 클릭해 열면 JSX가 변환되지 않아 <strong>흰 화면</strong>이 나올 수 있습니다.</p>' +
+            '<ol style="padding-left:1.25rem;margin:0 0 1rem">' +
+            '<li>터미널에서 이 프로젝트 폴더로 이동합니다.</li>' +
+            '<li><code style="background:#f1f5f9;padding:2px 6px;border-radius:4px">npm install</code> 을 한 번 실행합니다.</li>' +
+            '<li><code style="background:#f1f5f9;padding:2px 6px;border-radius:4px">npm run dev</code> 를 실행합니다.</li>' +
+            '<li>터미널에 나온 주소(보통 <code style="background:#f1f5f9;padding:2px 6px;border-radius:4px">http://localhost:5173</code>)로 브라우저에서 접속합니다.</li>' +
+            '</ol>' +
+            '<p style="font-size:14px;color:#64748b;margin:0">Live Server 등으로 HTML만 여는 경우에도 동일할 수 있습니다. 반드시 위 순서로 Vite를 사용해 주세요.</p>' +
+            '</div>';
+        }
+        setTimeout(showHelp, 3500);
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
